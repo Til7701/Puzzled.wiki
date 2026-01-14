@@ -1,0 +1,6 @@
+- Update Screenshots and their URLs in `de.til7701.PuzzleMoreDays.metainfo.xml.in`
+- Add Release Notes in `de.til7701.PuzzleMoreDays.metainfo.xml.in`
+- Update version in `Cargo.toml`
+- Update version in `meson.build`
+- Commit this as `Release <version>`
+- Tag the commit with the version tag in the format `v<major>.<minor>.<patch>`
