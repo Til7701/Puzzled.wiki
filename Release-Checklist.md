@@ -4,3 +4,5 @@
 - Update version in `meson.build`
 - Commit this as `Release <version>`
 - Tag the commit with the version tag in the format `v<major>.<minor>.<patch>`
+- Generate release notes in GitHub Release
+- Replace SHA in artifact with version
