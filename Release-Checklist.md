@@ -9,12 +9,14 @@
 
 ## Flathub
 
+https://github.com/flathub/de.til7701.Puzzled
+
 Manifest is based on:
 
 - Upstream Release manifest
 - https://github.com/flatpak/flatpak-builder-tools/tree/master/cargo#cargo_home-is-set-by-buildsystem
 
-## Update
+### Update
 
 1. Update `cargo-sources.json` using https://github.com/flatpak/flatpak-builder-tools/tree/master/cargo
 2. Mirror changes to the manifest from upstream, if any.
