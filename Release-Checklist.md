@@ -1,5 +1,6 @@
 - Update Screenshots and their URLs in `de.til7701.PuzzleMoreDays.metainfo.xml.in`
-    - For Screenshots: Window size 990x600px
+    - Window size 990x600px
+    - Disable minimize and maximize buttons
 - Add Release Notes in `de.til7701.PuzzleMoreDays.metainfo.xml.in`
 - Update version in `Cargo.toml`
 - Update version in `meson.build`
