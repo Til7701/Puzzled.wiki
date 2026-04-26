@@ -21,6 +21,7 @@ Manifest is based on:
 ### Update
 
 1. Update `cargo-sources.json` using https://github.com/flatpak/flatpak-builder-tools/tree/master/cargo
+`python3 flatpak-cargo-generator.py /.../Puzzled/Cargo.lock -o cargo-sources.json`
 2. Mirror changes to the manifest from upstream, if any.
 3. Update tag to pull sources from.
 4. Test build locally
