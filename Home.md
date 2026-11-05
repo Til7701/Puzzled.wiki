@@ -1,1 +1,1 @@
-Welcome to the PuzzleMoreDays wiki!
+Welcome to the Puzzled wiki!
